@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp4.MainPage"
+             Title="Quiz - .NET MAUI">
+
+    <ScrollView>
+        <VerticalStackLayout x:Name="PerguntasLayout" Padding="20" Spacing="25">
+
+            <Label Text="Quiz de Perguntas" FontSize="24" HorizontalOptions="Center" />
+
+            <!-- Pergunta 1 -->
+            <Label Text="1) Qual linguagem é usada no .NET MAUI?" FontAttributes="Bold"/>
+            <RadioButton GroupName="Q1" Content="Java" Value="Java"/>
+            <RadioButton GroupName="Q1" Content="C#" Value="C#"/>
+            <RadioButton GroupName="Q1" Content="Python" Value="Python"/>
+            <RadioButton GroupName="Q1" Content="C++" Value="C++"/>
+
+            <!-- Pergunta 2 -->
+            <Label Text="2) O que significa XAML?" FontAttributes="Bold"/>
+            <RadioButton GroupName="Q2" Content="Extensible Application Markup Language" Value="Extensible Application Markup Language"/>
+            <RadioButton GroupName="Q2" Content="Executable Application Modern Language" Value="Executable Application Modern Language"/>
+            <RadioButton GroupName="Q2" Content="Extra Advanced Markup Language" Value="Extra Advanced Markup Language"/>
+            <RadioButton GroupName="Q2" Content="XML App Modern Layout" Value="XML App Modern Layout"/>
+
+            <!-- Pergunta 3 -->
+            <Label Text="3) Qual plataforma o .NET MAUI suporta?" FontAttributes="Bold"/>
+            <RadioButton GroupName="Q3" Content="Apenas Windows" Value="Apenas Windows"/>
+            <RadioButton GroupName="Q3" Content="Windows e Android" Value="Windows e Android"/>
+            <RadioButton GroupName="Q3" Content="Windows, Android, iOS e MacOS" Value="Windows, Android, iOS e MacOS"/>
+            <RadioButton GroupName="Q3" Content="Somente Linux" Value="Somente Linux"/>
+
+            <!-- Pergunta 4 -->
+            <Label Text="4) Quem desenvolve o .NET MAUI?" FontAttributes="Bold"/>
+            <RadioButton GroupName="Q4" Content="Apple" Value="Apple"/>
+            <RadioButton GroupName="Q4" Content="Microsoft" Value="Microsoft"/>
+            <RadioButton GroupName="Q4" Content="Google" Value="Google"/>
+            <RadioButton GroupName="Q4" Content="Oracle" Value="Oracle"/>
+
+            <!-- Pergunta 5 -->
+            <Label Text="5) Qual linguagem é a principal para apps no .NET MAUI?" FontAttributes="Bold"/>
+            <RadioButton GroupName="Q5" Content="Java" Value="Java"/>
+            <RadioButton GroupName="Q5" Content="C#" Value="C#"/>
+            <RadioButton GroupName="Q5" Content="Kotlin" Value="Kotlin"/>
+            <RadioButton GroupName="Q5" Content="Swift" Value="Swift"/>
+
+            <!-- Botão -->
+            <Button Text="Verificar Respostas" Clicked="OnVerificarClicked" />
+
+            <Button Text="Reiniciar Quiz" Clicked="OnReiniciarClicked" />
+
+            <!-- Resultado -->
+            <Label x:Name="ResultadoLabel" FontSize="18" TextColor="Blue" />
+            
+            
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

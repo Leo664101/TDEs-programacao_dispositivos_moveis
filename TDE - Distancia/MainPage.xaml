@@ -1,0 +1,20 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp4.MainPage">
+
+    <VerticalStackLayout Padding="20" Spacing="10">
+        <Label Text="Distância entre dois pontos" FontSize="24" HorizontalOptions="Center" />
+
+        <Entry x:Name="axEntry" Placeholder="Digite Ax" Keyboard="Numeric"/>
+        <Entry x:Name="ayEntry" Placeholder="Digite Ay" Keyboard="Numeric"/>
+        <Entry x:Name="azEntry" Placeholder="Digite Az" Keyboard="Numeric"/>
+
+        <Entry x:Name="bxEntry" Placeholder="Digite Bx" Keyboard="Numeric"/>
+        <Entry x:Name="byEntry" Placeholder="Digite By" Keyboard="Numeric"/>
+        <Entry x:Name="bzEntry" Placeholder="Digite Bz" Keyboard="Numeric"/>
+
+        <Button Text="Calcular" Clicked="OnCalcularClicked"/>
+
+        <Label x:Name="resultadoLabel" Text="Resultado aparecerá aqui" />
+    </VerticalStackLayout>
+</ContentPage>
